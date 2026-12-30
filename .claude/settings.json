@@ -1,0 +1,17 @@
+{
+  "extraKnownMarketplaces": {
+    "dev-digest-ai": {
+      "source": {
+        "source": "github",
+        "repo": "DanZhul/dev-digest-ai-marketplace"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "architecture-review@dev-digest-ai": true,
+    "engineering-paved-path@dev-digest-ai": true,
+    "research-tools@dev-digest-ai": true,
+    "sdd-engineering@dev-digest-ai": true,
+    "security-review@dev-digest-ai": true
+  }
+}
